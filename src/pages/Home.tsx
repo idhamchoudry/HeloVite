@@ -156,7 +156,7 @@ export default function Home() {
         </div>
         <ul className="grid gap-4 text-sm text-neutral-700">
           <li className="rounded-md border border-purple-200 bg-white px-4 py-3">
-            <span className="font-semibold text-neutral-900">30+ launches</span>{" "}
+            <span className="font-semibold text-neutral-900">n+ launches</span>{" "}
             across web & product.
           </li>
           <li className="rounded-md border border-purple-200 bg-white px-4 py-3">
